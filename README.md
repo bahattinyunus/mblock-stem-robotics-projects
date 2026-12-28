@@ -1,5 +1,8 @@
 # mBlock Robotik ve Yapay Zeka Eğitimi: Görsel Programlama ve Akıllı Sistemlerde Uzmanlık Sınıfı
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 Bu depo, robotik, yapay zeka ve karmaşık algoritmik düşüncenin sinerjik entegrasyonuna odaklanan, **mBlock** platformunda uzmanlaşmaya adanmış kapsamlı ve çok boyutlu bir ekosistemdir. Temel blok tabanlı mantıktan ileri düzey, endüstriyel standartlardaki teknolojik paradigmalara geçiş sürecini yönetmek üzere tasarlanmıştır.
 
 ---
